@@ -26,14 +26,13 @@ Change `src/data/profile.json`, then rebuild. You do not need to touch the page 
 | `experience` | Jobs, grouped by organisation. Each role has `title`, `start`, `end`, `location`, `highlights`, and optional `links`. |
 | `education` | Schools. `credential` is the degree line. |
 | `certifications` | `featured: true` makes a large card. Others are a compact list. |
-| `projects` | `featured: true` is a card. The rest are the shorter list. `url` is the main link. `links` are extra links. |
 | `seo.title`, `seo.description` | Browser title, meta description, and social cards |
 
 Dates are `YYYY-MM` (for example `2026-08`) or a year (`2018`). An empty `end` renders as Present.
 
 ### Hide something
 
-- Delete the entry, or set `"placeholder": true` on a role, school, certification, skill, or project. Placeholder entries are left out of the page.
+- Delete the entry, or set `"placeholder": true` on a role, school, certification, or skill. Placeholder entries are left out of the page.
 - If every entry in a section is removed or marked placeholder, that section and its navigation link disappear.
 
 ### Logos

@@ -34,7 +34,6 @@ body,
 .site-footer,
 main,
 .section,
-.card,
 .logo-box {
   background: #ffffff;
 }
@@ -344,77 +343,6 @@ h2 {
   color: var(--muted);
 }
 
-.project-grid {
-  display: grid;
-  gap: 1rem;
-  margin-top: 0.5rem;
-}
-
-.card {
-  border: 1px solid var(--border);
-  padding: 1.35rem 1.35rem 1.2rem;
-}
-
-.card h3 {
-  margin: 0;
-  font-size: 1.15rem;
-}
-
-.card p {
-  margin: 0.65rem 0 0;
-  color: var(--muted);
-}
-
-.tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem;
-  margin: 0.9rem 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.tags li {
-  font-size: 0.75rem;
-  color: var(--muted);
-  border: 1px solid var(--border);
-  padding: 0.12rem 0.45rem;
-  background: #ffffff;
-}
-
-.card-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.8rem 1rem;
-  margin-top: 1rem;
-  font-weight: 600;
-}
-
-.more-list {
-  list-style: none;
-  margin: 1.5rem 0 0;
-  padding: 0;
-}
-
-.more-list li {
-  padding: 1.05rem 0;
-  border-top: 1px solid var(--border);
-}
-
-.more-list h3 {
-  margin: 0;
-  font-size: 1.05rem;
-}
-
-.more-list h3 a {
-  color: var(--text);
-  text-decoration: none;
-}
-
-.more-list h3 a:hover {
-  color: var(--accent-text);
-}
-
 .entries {
   display: flex;
   flex-direction: column;
@@ -538,11 +466,7 @@ h2 {
 }
 
 .site-footer p {
-  margin: 0 0 0.85rem;
-}
-
-.site-footer .social {
-  margin-bottom: 0.9rem;
+  margin: 0;
 }
 
 .button {
@@ -601,10 +525,6 @@ h2 {
     grid-template-columns: minmax(0, 1.55fr) minmax(16rem, 0.7fr);
     gap: 4rem;
     align-items: start;
-  }
-
-  .project-grid {
-    grid-template-columns: 1fr 1fr;
   }
 
   #certifications .entries {

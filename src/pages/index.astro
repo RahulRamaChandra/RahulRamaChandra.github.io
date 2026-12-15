@@ -1,0 +1,304 @@
+---
+import Base from "../layouts/Base.astro";
+import SocialLinks from "../components/SocialLinks.astro";
+import profile from "../data/profile.json";
+
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+function shown<T extends { placeholder?: boolean }>(items: T[]): T[] {
+  return items.filter((item) => item.placeholder !== true);
+}
+
+function formatWhen(value: string): string {
+  if (!value) return "Present";
+  const [year, month] = value.split("-");
+  if (!month) return year;
+  const index = Number(month) - 1;
+  if (!year || index < 0 || index > 11) return value;
+  return `${MONTHS[index]} ${year}`;
+}
+
+function formatRange(start: string, end: string): string {
+  return `${formatWhen(start)} – ${end ? formatWhen(end) : "Present"}`;
+}
+
+const focus = profile.focus.filter(Boolean);
+const skills = shown(profile.skills).filter((skill) => skill.name);
+const experience = profile.experience
+  .map((org) => ({ ...org, roles: shown(org.roles) }))
+  .filter((org) => org.roles.length > 0);
+const education = shown(profile.education).filter((item) => item.school || item.credential);
+const certifications = shown(profile.certifications).filter((item) => item.name);
+const featuredCerts = certifications.filter((item) => item.featured);
+const otherCerts = certifications.filter((item) => !item.featured);
+const projects = shown(profile.projects).filter((item) => item.title && item.url);
+const featuredProjects = projects.filter((item) => item.featured);
+const moreProjects = projects.filter((item) => !item.featured);
+const headlineCerts = featuredCerts.map((item) => item.name);
+
+const nav = [
+  profile.about.length ? ["About", "#about"] : null,
+  focus.length || skills.length ? ["Skills", "#skills"] : null,
+  projects.length ? ["Work", "#work"] : null,
+  experience.length ? ["Experience", "#experience"] : null,
+  education.length ? ["Education", "#education"] : null,
+  certifications.length ? ["Certifications", "#certifications"] : null,
+  ["Contact", "#contact"],
+].filter((item): item is [string, string] => item !== null);
+---
+
+<Base>
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a class="brand" href="#top">
+        <span class="mark" aria-hidden="true">RC</span>
+        <span class="brand-name">{profile.name}</span>
+      </a>
+      <nav class="nav" aria-label="Page">
+        {nav.map(([label, href]) => <a href={href}>{label}</a>)}
+      </nav>
+    </div>
+  </header>
+
+  <main id="content">
+    <div class="wrap" id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div>
+          <p class="eyebrow">{profile.location}</p>
+          <h1 id="hero-title">{profile.name}</h1>
+          <p class="role">{profile.role}</p>
+          <p class="lede">{profile.tagline}</p>
+          <SocialLinks email={profile.email} linkedin={profile.linkedin} github={profile.github} />
+        </div>
+        <aside class="portrait-card">
+          <img
+            class="portrait"
+            src={profile.avatar}
+            width="460"
+            height="460"
+            alt={`Portrait of ${profile.name}`}
+            fetchpriority="high"
+          />
+          {headlineCerts.length > 0 && (
+            <ul class="credential-links">
+              {featuredCerts.map((cert) => (
+                <li><a href="#certifications">{cert.shortName || cert.name}</a></li>
+              ))}
+            </ul>
+          )}
+        </aside>
+      </section>
+
+      {profile.about.length > 0 && (
+        <section class="section" id="about" aria-labelledby="about-title">
+          <h2 id="about-title">About</h2>
+          <div class="about-grid">
+            <div class="prose">
+              {profile.about.map((paragraph) => <p>{paragraph}</p>)}
+            </div>
+            {profile.facts.length > 0 && (
+              <dl class="facts">
+                {profile.facts.map((fact) => (
+                  <div>
+                    <dt>{fact.label}</dt>
+                    <dd>{fact.value}</dd>
+                  </div>
+                ))}
+              </dl>
+            )}
+          </div>
+        </section>
+      )}
+
+      {(focus.length > 0 || skills.length > 0) && (
+        <section class="section" id="skills" aria-labelledby="skills-title">
+          <h2 id="skills-title">Skills</h2>
+          {focus.length > 0 && (
+            <ul class="focus">
+              {focus.map((item) => <li>{item}</li>)}
+            </ul>
+          )}
+          {skills.length > 0 && (
+            <ul class="logo-grid">
+              {skills.map((skill) => (
+                <li>
+                  {skill.logo ? (
+                    <span class="logo-plate">
+                      <img src={skill.logo} alt="" width="30" height="30" />
+                    </span>
+                  ) : null}
+                  <span>{skill.name}</span>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
+      )}
+
+      {projects.length > 0 && (
+        <section class="section" id="work" aria-labelledby="work-title">
+          <h2 id="work-title">Selected work</h2>
+          {profile.projectsIntro && <p class="lede">{profile.projectsIntro}</p>}
+          {featuredProjects.length > 0 && (
+            <div class="project-grid">
+              {featuredProjects.map((project) => (
+                <article class="card">
+                  <h3>{project.title}</h3>
+                  <p>{project.summary}</p>
+                  {project.tags.length > 0 && (
+                    <ul class="tags">
+                      {project.tags.map((tag) => <li>{tag}</li>)}
+                    </ul>
+                  )}
+                  <div class="card-links">
+                    <a href={project.url} rel="noopener noreferrer">Repository<span class="sr-only">: {project.title}</span></a>
+                    {project.links.map((link) => (
+                      <a href={link.url} rel="noopener noreferrer">{link.label}<span class="sr-only"> for {project.title}</span></a>
+                    ))}
+                  </div>
+                </article>
+              ))}
+            </div>
+          )}
+          {moreProjects.length > 0 && (
+            <ul class="more-list">
+              {moreProjects.map((project) => (
+                <li>
+                  <h3><a href={project.url} rel="noopener noreferrer">{project.title}</a></h3>
+                  <p class="meta">{project.summary}</p>
+                  {project.links.length > 0 && (
+                    <div class="inline-links">
+                      {project.links.map((link) => (
+                        <a href={link.url} rel="noopener noreferrer">{link.label}</a>
+                      ))}
+                    </div>
+                  )}
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
+      )}
+
+      {experience.length > 0 && (
+        <section class="section" id="experience" aria-labelledby="experience-title">
+          <h2 id="experience-title">Experience</h2>
+          <div class="entries">
+            {experience.map((org) => (
+              <article class="entry">
+                <div class="logo-box">
+                  {org.logo ? (
+                    <img src={org.logo} alt={org.logoAlt || ""} />
+                  ) : (
+                    <span class="monogram" aria-hidden="true">{org.organization.slice(0, 1)}</span>
+                  )}
+                </div>
+                <div class="entry-body">
+                  <h3>{org.organization}</h3>
+                  {org.roles.map((role) => (
+                    <div class="role-block">
+                      <div class="role-line">
+                        <h4>{role.title}</h4>
+                        <p class="meta">{formatRange(role.start, role.end)}</p>
+                      </div>
+                      {role.location && <p class="meta">{role.location}</p>}
+                      {role.highlights.length > 0 && (
+                        <ul>
+                          {role.highlights.map((item) => <li>{item}</li>)}
+                        </ul>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {education.length > 0 && (
+        <section class="section" id="education" aria-labelledby="education-title">
+          <h2 id="education-title">Education</h2>
+          <div class="entries">
+            {education.map((item) => (
+              <article class="entry">
+                <div class="logo-box">
+                  {item.logo ? (
+                    <img src={item.logo} alt={item.logoAlt || ""} />
+                  ) : (
+                    <span class="monogram" aria-hidden="true">{item.school.slice(0, 1)}</span>
+                  )}
+                </div>
+                <div class="entry-body">
+                  <h3>{item.school}</h3>
+                  <p class="credential">{item.credential}</p>
+                  <p class="meta">{formatRange(item.start, item.end)}</p>
+                  {item.details && <p>{item.details}</p>}
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {certifications.length > 0 && (
+        <section class="section" id="certifications" aria-labelledby="certifications-title">
+          <h2 id="certifications-title">Certifications</h2>
+          <div class="entries">
+            {certifications.map((cert) => (
+              <article class:list={["entry", { featured: cert.featured }]}>
+                <div class="logo-box">
+                  {cert.logo && <img src={cert.logo} alt={cert.logoAlt || ""} />}
+                </div>
+                <div class="entry-body">
+                  <h3>
+                    {cert.credentialUrl ? (
+                      <a href={cert.credentialUrl} rel="noopener noreferrer">{cert.name}</a>
+                    ) : cert.name}
+                  </h3>
+                  <p class="meta">
+                    {cert.issuer}
+                    {cert.issued ? ` · ${formatWhen(cert.issued)}` : ""}
+                  </p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
+
+      <section class="section" id="contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <div class="contact-panel">
+          {profile.contactNote && <p class="lede">{profile.contactNote}</p>}
+          {profile.email && (
+            <a class="contact-email" href={`mailto:${profile.email}`}>{profile.email}</a>
+          )}
+          <SocialLinks email={profile.email} linkedin={profile.linkedin} github={profile.github} />
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>{profile.name} · {profile.location}</p>
+      <SocialLinks email={profile.email} linkedin={profile.linkedin} github={profile.github} />
+      <p>Selected work is summarized from public GitHub repositories.</p>
+    </div>
+  </footer>
+</Base>
+
+<style>
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+</style>

@@ -1,0 +1,405 @@
+{
+  "name": "Rahul Rama Chandran",
+  "role": "Data Protection Officer and AI Delivery Lead, Idiro Analytics",
+  "tagline": "People-first AI practitioner building ethical, impactful, and scalable systems, with data protection as part of the work.",
+  "location": "Dublin, County Dublin, Ireland",
+  "avatar": "/avatar.jpg",
+  "email": "rahulrchandran00@gmail.com",
+  "github": "https://github.com/RahulRamaChandra",
+  "linkedin": "https://www.linkedin.com/in/rahul-rama-chandran-6560a6149/",
+  "projectsIntro": "Public repositories. Summaries follow each repository's README and source.",
+  "contactNote": "Open to conversations about applying AI thoughtfully.",
+  "seo": {
+    "title": "Rahul Rama Chandran · AI Delivery Lead & Data Protection Officer",
+    "description": "Data Protection Officer and AI Delivery Lead at Idiro Analytics in Dublin. People-first AI, responsible AI, data protection, and machine learning."
+  },
+  "about": [
+    "I am a people-first AI practitioner. I specialize in building ethical, impactful, and scalable AI, on the view that technology should serve real human needs. I want the systems I work on to empower communities, solve meaningful problems, and support responsible, sustainable innovation.",
+    "My experience covers AI development, data-driven decision making, automation, and product-focused machine learning. I combine technical depth with a human-centred approach, with a focus on responsible AI, ethical model design, digital inclusion, and using technology for social impact.",
+    "I learn quickly, experiment with intent, and like turning a complex challenge into a practical solution. I work at the intersection of AI strategy, product innovation, and human-centred design. If you are exploring how to apply AI thoughtfully, I am open to that conversation."
+  ],
+  "facts": [
+    {
+      "label": "Based in",
+      "value": "Dublin, County Dublin, Ireland"
+    },
+    {
+      "label": "Now",
+      "value": "Data Protection Officer and AI Delivery Lead, Idiro Analytics"
+    },
+    {
+      "label": "Also",
+      "value": "CEO, East Venice Sweet Water W.L.L., Bahrain"
+    },
+    {
+      "label": "Earlier",
+      "value": "Associate Data Scientist at Techvantage Analytics, and Programmer Analyst at Cognizant"
+    }
+  ],
+  "focus": [
+    "Enterprise Architecture",
+    "Evaluation & Optimization",
+    "Integration Architecture",
+    "Responsible AI",
+    "GDPR & data protection",
+    "Generative AI & LLMs"
+  ],
+  "skills": [
+    { "name": "Azure AI", "logo": "/icons/azure.svg" },
+    { "name": "Microsoft Fabric", "logo": "/icons/microsoft-fabric.svg" },
+    { "name": "Claude", "logo": "/icons/claude.svg" },
+    { "name": "Hugging Face", "logo": "/icons/huggingface.svg" },
+    { "name": "Python", "logo": "/icons/python.svg" },
+    { "name": "PyTorch", "logo": "/icons/pytorch.svg" },
+    { "name": "scikit-learn", "logo": "/icons/scikit-learn.svg" },
+    { "name": "Pandas", "logo": "/icons/pandas.svg" },
+    { "name": "NumPy", "logo": "/icons/numpy.svg" },
+    { "name": "Jupyter", "logo": "/icons/jupyter.svg" },
+    { "name": "Power BI", "logo": "/icons/powerbi.svg" },
+    { "name": "MySQL", "logo": "/icons/mysql.svg" },
+    { "name": "Flask", "logo": "/icons/flask.svg" },
+    { "name": "FastAPI", "logo": "/icons/fastapi.svg" },
+    { "name": "TypeScript", "logo": "/icons/typescript.svg" },
+    { "name": "Git", "logo": "/icons/git.svg" },
+    { "name": "GitHub", "logo": "/icons/github.svg" }
+  ],
+  "experience": [
+    {
+      "organization": "Idiro Analytics",
+      "roles": [
+        {
+          "title": "Data Protection Officer",
+          "start": "2026-08",
+          "end": "",
+          "location": "Dublin, County Dublin, Ireland",
+          "highlights": [
+            "Monitor compliance: oversee alignment with the GDPR, applicable data laws, and internal policies through training, staff awareness, and audits.",
+            "Guide privacy impact: advise on Data Protection Impact Assessments (DPIAs) so privacy by design is embedded in projects.",
+            "Regulatory collaboration: act as the contact point for the Data Protection Commission (DPC).",
+            "Support data subjects: be the touchpoint for users and data subjects, with attention to data-processing risks."
+          ]
+        },
+        {
+          "title": "AI Delivery Lead",
+          "start": "2026-06",
+          "end": "",
+          "location": "Dublin, County Dublin, Ireland",
+          "highlights": []
+        },
+        {
+          "title": "Data Scientist",
+          "start": "2024-08",
+          "end": "2026-06",
+          "location": "Dublin, Ireland",
+          "highlights": []
+        }
+      ]
+    },
+    {
+      "organization": "East Venice Sweet Water W.L.L.",
+      "roles": [
+        {
+          "title": "CEO",
+          "start": "2025-12",
+          "end": "",
+          "location": "Bahrain",
+          "highlights": [],
+          "links": [
+            {
+              "label": "Company site",
+              "url": "https://eastvenicesweetwater.com"
+            },
+            {
+              "label": "Repository",
+              "url": "https://github.com/RahulRamaChandra/east-venice-sweet-water"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "organization": "Techvantage Analytics",
+      "roles": [
+        {
+          "title": "Associate Data Scientist",
+          "start": "2022-08",
+          "end": "2023-08",
+          "location": "Thiruvananthapuram, Kerala, India",
+          "highlights": []
+        }
+      ]
+    },
+    {
+      "organization": "IMS Learning Resources Pvt. Ltd.",
+      "roles": [
+        {
+          "title": "Career Guidance Coach, Mentor, and Mathematics Tutor",
+          "start": "2022-11",
+          "end": "2023-07",
+          "location": "Trivandrum, Kerala, India",
+          "highlights": [
+            "Career guidance coach and mentor for CAT, GRE, and GMAT aspirants.",
+            "Mathematics tutor for quantitative aptitude, data interpretation, and logical reasoning."
+          ]
+        }
+      ]
+    },
+    {
+      "organization": "Cognizant",
+      "roles": [
+        {
+          "title": "Programmer Analyst",
+          "start": "2020-08",
+          "end": "2022-08",
+          "location": "Chennai, Tamil Nadu, India",
+          "highlights": []
+        }
+      ]
+    },
+    {
+      "organization": "Growing Stars Inc",
+      "roles": [
+        {
+          "title": "Mathematics Tutor and Academic Mentor",
+          "start": "2020-08",
+          "end": "2022-08",
+          "location": "Pleasanton, California, United States",
+          "highlights": [
+            "Online mathematics tutor and academic mentor.",
+            "Teaching covered algebra, trigonometry, geometry, calculus, and statistics."
+          ]
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Dublin Business School",
+      "credential": "MSc, Business Analytics",
+      "start": "2023-09",
+      "end": "2024-09",
+      "details": ""
+    },
+    {
+      "school": "College of Engineering, Trivandrum",
+      "credential": "MTech, Mechatronics, Robotics, and Automation Engineering",
+      "start": "2018",
+      "end": "2020",
+      "details": ""
+    },
+    {
+      "school": "Amal Jyothi College of Engineering",
+      "credential": "BTech, Mechanical Engineering",
+      "start": "2014",
+      "end": "2018",
+      "details": ""
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Microsoft Certified: Azure AI Engineer Associate",
+      "shortName": "Azure AI Engineer Associate",
+      "issuer": "Microsoft",
+      "featured": true,
+      "logo": "/logos/microsoft-certified-associate.svg",
+      "logoAlt": "Microsoft Certified Associate badge",
+      "credentialUrl": "",
+      "issued": ""
+    },
+    {
+      "name": "Claude Certified Architect",
+      "shortName": "Claude Certified Architect",
+      "issuer": "Anthropic",
+      "featured": true,
+      "logo": "/logos/issuers/claude.svg",
+      "logoAlt": "Claude logo",
+      "credentialUrl": "",
+      "issued": ""
+    },
+    {
+      "name": "Get started with lakehouses in Microsoft Fabric",
+      "issuer": "Microsoft",
+      "featured": false,
+      "logo": "/icons/microsoft-fabric.svg",
+      "logoAlt": "Microsoft Fabric logo",
+      "credentialUrl": "",
+      "issued": ""
+    },
+    {
+      "name": "Load data into a Microsoft Fabric data warehouse",
+      "issuer": "Microsoft",
+      "featured": false,
+      "logo": "/icons/microsoft-fabric.svg",
+      "logoAlt": "Microsoft Fabric logo",
+      "credentialUrl": "",
+      "issued": ""
+    },
+    {
+      "name": "Use Data Factory pipelines in Microsoft Fabric",
+      "issuer": "Microsoft",
+      "featured": false,
+      "logo": "/icons/microsoft-fabric.svg",
+      "logoAlt": "Microsoft Fabric logo",
+      "credentialUrl": "",
+      "issued": ""
+    },
+    {
+      "name": "Evaluate generative AI performance in Azure AI Foundry portal",
+      "issuer": "Microsoft",
+      "featured": false,
+      "logo": "/icons/azure.svg",
+      "logoAlt": "Microsoft Azure logo",
+      "credentialUrl": "",
+      "issued": ""
+    },
+    {
+      "name": "Discover Azure AI Agents with A2A",
+      "issuer": "Microsoft",
+      "featured": false,
+      "logo": "/icons/azure.svg",
+      "logoAlt": "Microsoft Azure logo",
+      "credentialUrl": "",
+      "issued": ""
+    }
+  ],
+  "projects": [
+    {
+      "title": "Text Summarizer",
+      "featured": true,
+      "url": "https://github.com/RahulRamaChandra/Text-Summarizer-Project",
+      "summary": "End-to-end abstractive summarization project. It ingests the SAMSum dataset, fine-tunes google/pegasus-cnn_dailymail, and evaluates with ROUGE and sacreBLEU. The repository also includes a FastAPI service and a Dockerfile.",
+      "tags": ["Python", "PyTorch", "Hugging Face", "Pegasus", "FastAPI", "Docker"],
+      "links": []
+    },
+    {
+      "title": "Interview Question Generator",
+      "featured": true,
+      "url": "https://github.com/RahulRamaChandra/Interview-Question-Generator",
+      "summary": "A FastAPI application that accepts a PDF and writes interview questions and answers to CSV. Document handling uses LangChain, PyPDF, OpenAI chat models (the splitter is configured for gpt-3.5-turbo), and a FAISS vector store.",
+      "tags": ["Python", "LangChain", "OpenAI", "FAISS", "FastAPI"],
+      "links": []
+    },
+    {
+      "title": "APS Fault Detection",
+      "featured": true,
+      "url": "https://github.com/RahulRamaChandra/aps-fault-detection",
+      "summary": "Sensor fault detection for the APS failure training set, organised as a training and batch-prediction pipeline: ingestion, validation, transformation, training, evaluation, and a model pusher. Dependencies include pandas, NumPy, scikit-learn, XGBoost, FastAPI, MongoDB, and Apache Airflow.",
+      "tags": ["Python", "scikit-learn", "XGBoost", "Pandas", "FastAPI"],
+      "links": []
+    },
+    {
+      "title": "Power BI Projects",
+      "featured": true,
+      "url": "https://github.com/RahulRamaChandra/Power_BI_Projects",
+      "summary": "Analytics reports in Power BI, including a product report and a student spend analysis saved as .pbix files, plus an insurance-claims dataset and notebook.",
+      "tags": ["Power BI", "Analytics"],
+      "links": []
+    },
+    {
+      "title": "East Venice Sweet Water",
+      "featured": true,
+      "url": "https://github.com/RahulRamaChandra/east-venice-sweet-water",
+      "summary": "Website for East Venice Sweet Water. The repository describes a sweet-water supply with tanker delivery for pools, hotels, and construction sites, built with React, TypeScript, Vite, and Tailwind, with Supabase among the dependencies.",
+      "tags": ["TypeScript", "React", "Vite", "Tailwind", "Supabase"],
+      "links": [
+        {
+          "label": "Site",
+          "url": "https://eastvenicesweetwater.com"
+        }
+      ]
+    },
+    {
+      "title": "ML Notebooks",
+      "featured": true,
+      "url": "https://github.com/RahulRamaChandra/ML-Notebooks",
+      "summary": "Jupyter notebooks for California housing price prediction, MNIST classification, the Titanic dataset, and a spam classifier, plus a folder of APS sensor-fault notebooks.",
+      "tags": ["Python", "Jupyter", "Machine learning"],
+      "links": []
+    },
+    {
+      "title": "WeBot",
+      "featured": false,
+      "url": "https://github.com/RahulRamaChandra/WeBot",
+      "summary": "Python web-crawler toolkit built with crawl4ai: breadth-first deep crawls, link filtering, and page extraction to markdown and JSON.",
+      "tags": ["Python", "crawl4ai"],
+      "links": []
+    },
+    {
+      "title": "Hugging Face Agents",
+      "featured": false,
+      "url": "https://github.com/RahulRamaChandra/Agents",
+      "summary": "Repository for the Hugging Face Agents course. The public tree is a short README naming the course.",
+      "tags": ["Hugging Face", "Agents"],
+      "links": []
+    },
+    {
+      "title": "Decision Analytics Chatbot",
+      "featured": false,
+      "url": "https://github.com/RahulRamaChandra/Decision-Analytics-Chatbot",
+      "summary": "Described in the repository as a chatbot for the firm Decision Analytics. Implementation files are not in the public tree.",
+      "tags": ["Chatbot"],
+      "links": []
+    },
+    {
+      "title": "Exploratory Data Analysis",
+      "featured": false,
+      "url": "https://github.com/RahulRamaChandra/Exploratory-Data-Analysis",
+      "summary": "Notebooks on visualization and feature engineering, including bike-sharing trips and Cristiano Ronaldo match data.",
+      "tags": ["Python", "Jupyter", "EDA"],
+      "links": []
+    },
+    {
+      "title": "Python Projects",
+      "featured": false,
+      "url": "https://github.com/RahulRamaChandra/Python-Projects",
+      "summary": "Small applied Python programs, including a QR-code generator, password generator, BMI calculator, and GUI tools for a text editor, student records, and weight conversion.",
+      "tags": ["Python"],
+      "links": []
+    },
+    {
+      "title": "Advanced Python Projects",
+      "featured": false,
+      "url": "https://github.com/RahulRamaChandra/Advanced_Python_Projects",
+      "summary": "GUI scripts for a digital clock, desktop notifications, and a music player, plus the Monty Hall problem, spelling correction, turtle graphics, and extracting text from video.",
+      "tags": ["Python"],
+      "links": []
+    },
+    {
+      "title": "Flask",
+      "featured": false,
+      "url": "https://github.com/RahulRamaChandra/Flask",
+      "summary": "Flask samples, including a MySQL-backed app, and a separate flask_demo with templates and static files.",
+      "tags": ["Python", "Flask", "MySQL"],
+      "links": [
+        {
+          "label": "flask_demo",
+          "url": "https://github.com/RahulRamaChandra/API"
+        }
+      ]
+    },
+    {
+      "title": "Pandas",
+      "featured": false,
+      "url": "https://github.com/RahulRamaChandra/Pandas",
+      "summary": "Notebook practice, including a Titanic solution folder.",
+      "tags": ["Python", "Pandas", "Jupyter"],
+      "links": []
+    },
+    {
+      "title": "MySQL",
+      "featured": false,
+      "url": "https://github.com/RahulRamaChandra/MySQL",
+      "summary": "SQL scripts for queries, joins, and stored procedures.",
+      "tags": ["MySQL", "SQL"],
+      "links": []
+    },
+    {
+      "title": "Statistics",
+      "featured": false,
+      "url": "https://github.com/RahulRamaChandra/Statistics",
+      "summary": "Two folders of statistics notes.",
+      "tags": ["Statistics"],
+      "links": []
+    }
+  ]
+}

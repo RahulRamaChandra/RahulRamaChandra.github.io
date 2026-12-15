@@ -30,16 +30,11 @@ const experience = profile.experience
 const education = shown(profile.education).filter((item) => item.school || item.credential);
 const certifications = shown(profile.certifications).filter((item) => item.name);
 const featuredCerts = certifications.filter((item) => item.featured);
-const otherCerts = certifications.filter((item) => !item.featured);
-const projects = shown(profile.projects).filter((item) => item.title && item.url);
-const featuredProjects = projects.filter((item) => item.featured);
-const moreProjects = projects.filter((item) => !item.featured);
 const headlineCerts = featuredCerts.map((item) => item.name);
 
 const nav = [
   profile.about.length ? ["About", "#about"] : null,
   focus.length || skills.length ? ["Skills", "#skills"] : null,
-  projects.length ? ["Work", "#work"] : null,
   experience.length ? ["Experience", "#experience"] : null,
   education.length ? ["Education", "#education"] : null,
   certifications.length ? ["Certifications", "#certifications"] : null,
@@ -128,51 +123,6 @@ const nav = [
                     </span>
                   ) : null}
                   <span>{skill.name}</span>
-                </li>
-              ))}
-            </ul>
-          )}
-        </section>
-      )}
-
-      {projects.length > 0 && (
-        <section class="section" id="work" aria-labelledby="work-title">
-          <h2 id="work-title">Selected work</h2>
-          {profile.projectsIntro && <p class="lede">{profile.projectsIntro}</p>}
-          {featuredProjects.length > 0 && (
-            <div class="project-grid">
-              {featuredProjects.map((project) => (
-                <article class="card">
-                  <h3>{project.title}</h3>
-                  <p>{project.summary}</p>
-                  {project.tags.length > 0 && (
-                    <ul class="tags">
-                      {project.tags.map((tag) => <li>{tag}</li>)}
-                    </ul>
-                  )}
-                  <div class="card-links">
-                    <a href={project.url} rel="noopener noreferrer">Repository<span class="sr-only">: {project.title}</span></a>
-                    {project.links.map((link) => (
-                      <a href={link.url} rel="noopener noreferrer">{link.label}<span class="sr-only"> for {project.title}</span></a>
-                    ))}
-                  </div>
-                </article>
-              ))}
-            </div>
-          )}
-          {moreProjects.length > 0 && (
-            <ul class="more-list">
-              {moreProjects.map((project) => (
-                <li>
-                  <h3><a href={project.url} rel="noopener noreferrer">{project.title}</a></h3>
-                  <p class="meta">{project.summary}</p>
-                  {project.links.length > 0 && (
-                    <div class="inline-links">
-                      {project.links.map((link) => (
-                        <a href={link.url} rel="noopener noreferrer">{link.label}</a>
-                      ))}
-                    </div>
-                  )}
                 </li>
               ))}
             </ul>
@@ -283,8 +233,6 @@ const nav = [
   <footer class="site-footer">
     <div class="wrap">
       <p>{profile.name} · {profile.location}</p>
-      <SocialLinks email={profile.email} linkedin={profile.linkedin} github={profile.github} />
-      <p>Selected work is summarized from public GitHub repositories.</p>
     </div>
   </footer>
 </Base>

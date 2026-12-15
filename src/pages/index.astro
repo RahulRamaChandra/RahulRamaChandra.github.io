@@ -1,5 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
+import SocialLinks from "../components/SocialLinks.astro";
 import profile from "../data/profile.json";
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -48,13 +49,15 @@ const nav = [
 
 <Base>
   <header class="site-header">
-    <a class="brand" href="#top">
-      <span class="mark" aria-hidden="true">RC</span>
-      <span class="brand-name">{profile.name}</span>
-    </a>
-    <nav class="nav" aria-label="Page">
-      {nav.map(([label, href]) => <a href={href}>{label}</a>)}
-    </nav>
+    <div class="wrap header-bar">
+      <a class="brand" href="#top">
+        <span class="mark" aria-hidden="true">RC</span>
+        <span class="brand-name">{profile.name}</span>
+      </a>
+      <nav class="nav" aria-label="Page">
+        {nav.map(([label, href]) => <a href={href}>{label}</a>)}
+      </nav>
+    </div>
   </header>
 
   <main id="content">
@@ -65,17 +68,7 @@ const nav = [
           <h1 id="hero-title">{profile.name}</h1>
           <p class="role">{profile.role}</p>
           <p class="lede">{profile.tagline}</p>
-          <div class="actions">
-            {profile.email && (
-              <a class="button primary" href={`mailto:${profile.email}`}>Email</a>
-            )}
-            {profile.linkedin && (
-              <a class="button ghost" href={profile.linkedin} rel="me noopener noreferrer">LinkedIn</a>
-            )}
-            {profile.github && (
-              <a class="button ghost" href={profile.github} rel="me noopener noreferrer">GitHub</a>
-            )}
-          </div>
+          <SocialLinks email={profile.email} linkedin={profile.linkedin} github={profile.github} />
         </div>
         <aside class="portrait-card">
           <img
@@ -190,107 +183,87 @@ const nav = [
       {experience.length > 0 && (
         <section class="section" id="experience" aria-labelledby="experience-title">
           <h2 id="experience-title">Experience</h2>
-          {experience.map((org) => (
-            <article class="org">
-              <div class="org-head">
-                {org.logo ? (
-                  <img class="org-logo" src={org.logo} alt={org.logoAlt || ""} />
-                ) : (
-                  <span class="monogram" aria-hidden="true">{org.organization.slice(0, 1)}</span>
-                )}
-                <h3>{org.organization}</h3>
-              </div>
-              {org.roles.map((role) => (
-                <div class="role-block">
-                  <h4>{role.title}</h4>
-                  <p class="meta">
-                    {formatRange(role.start, role.end)}
-                    {role.location ? ` · ${role.location}` : ""}
-                  </p>
-                  {role.highlights.length > 0 && (
-                    <ul>
-                      {role.highlights.map((item) => <li>{item}</li>)}
-                    </ul>
+          <div class="entries">
+            {experience.map((org) => (
+              <article class="entry">
+                <div class="logo-box">
+                  {org.logo ? (
+                    <img src={org.logo} alt={org.logoAlt || ""} />
+                  ) : (
+                    <span class="monogram" aria-hidden="true">{org.organization.slice(0, 1)}</span>
                   )}
                 </div>
-              ))}
-            </article>
-          ))}
+                <div class="entry-body">
+                  <h3>{org.organization}</h3>
+                  {org.roles.map((role) => (
+                    <div class="role-block">
+                      <div class="role-line">
+                        <h4>{role.title}</h4>
+                        <p class="meta">{formatRange(role.start, role.end)}</p>
+                      </div>
+                      {role.location && <p class="meta">{role.location}</p>}
+                      {role.highlights.length > 0 && (
+                        <ul>
+                          {role.highlights.map((item) => <li>{item}</li>)}
+                        </ul>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              </article>
+            ))}
+          </div>
         </section>
       )}
 
       {education.length > 0 && (
         <section class="section" id="education" aria-labelledby="education-title">
           <h2 id="education-title">Education</h2>
-          <ul class="edu-list">
+          <div class="entries">
             {education.map((item) => (
-              <li>
-                <div class="org-head">
+              <article class="entry">
+                <div class="logo-box">
                   {item.logo ? (
-                    <img class="org-logo" src={item.logo} alt={item.logoAlt || ""} />
+                    <img src={item.logo} alt={item.logoAlt || ""} />
                   ) : (
                     <span class="monogram" aria-hidden="true">{item.school.slice(0, 1)}</span>
                   )}
-                  <div>
-                    <h3>{item.school}</h3>
-                    <p class="credential">{item.credential}</p>
-                    <p class="meta">{formatRange(item.start, item.end)}</p>
-                    {item.details && <p>{item.details}</p>}
-                  </div>
                 </div>
-              </li>
+                <div class="entry-body">
+                  <h3>{item.school}</h3>
+                  <p class="credential">{item.credential}</p>
+                  <p class="meta">{formatRange(item.start, item.end)}</p>
+                  {item.details && <p>{item.details}</p>}
+                </div>
+              </article>
             ))}
-          </ul>
+          </div>
         </section>
       )}
 
       {certifications.length > 0 && (
         <section class="section" id="certifications" aria-labelledby="certifications-title">
           <h2 id="certifications-title">Certifications</h2>
-          {featuredCerts.length > 0 && (
-            <div class="featured-certs">
-              {featuredCerts.map((cert) => (
-                <article class="card cert-card">
-                  {cert.logo && (
-                    <div class="cert-logo">
-                      <img src={cert.logo} alt={cert.logoAlt || ""} width="112" height="112" />
-                    </div>
-                  )}
-                  <div>
-                    <h3>
-                      {cert.credentialUrl ? (
-                        <a href={cert.credentialUrl} rel="noopener noreferrer">{cert.name}</a>
-                      ) : cert.name}
-                    </h3>
-                    <p class="meta">
-                      {cert.issuer}
-                      {cert.issued ? ` · ${formatWhen(cert.issued)}` : ""}
-                    </p>
-                  </div>
-                </article>
-              ))}
-            </div>
-          )}
-          {otherCerts.length > 0 && (
-            <ul class="learn-list">
-              {otherCerts.map((cert) => (
-                <li>
-                  {cert.logo && <img src={cert.logo} alt={cert.logoAlt || ""} width="48" height="48" />}
-                  <div>
-                    <h3>
-                      {cert.credentialUrl ? (
-                        <a href={cert.credentialUrl} rel="noopener noreferrer">{cert.name}</a>
-                      ) : cert.name}
-                    </h3>
-                    <p class="meta">
-                      {cert.issuer}
-                      {cert.issued ? ` · ${formatWhen(cert.issued)}` : ""}
-                    </p>
-                  </div>
-                </li>
-              ))}
-            </ul>
-          )}
+          <div class="entries">
+            {certifications.map((cert) => (
+              <article class:list={["entry", { featured: cert.featured }]}>
+                <div class="logo-box">
+                  {cert.logo && <img src={cert.logo} alt={cert.logoAlt || ""} />}
+                </div>
+                <div class="entry-body">
+                  <h3>
+                    {cert.credentialUrl ? (
+                      <a href={cert.credentialUrl} rel="noopener noreferrer">{cert.name}</a>
+                    ) : cert.name}
+                  </h3>
+                  <p class="meta">
+                    {cert.issuer}
+                    {cert.issued ? ` · ${formatWhen(cert.issued)}` : ""}
+                  </p>
+                </div>
+              </article>
+            ))}
+          </div>
         </section>
       )}
 
@@ -301,14 +274,7 @@ const nav = [
           {profile.email && (
             <a class="contact-email" href={`mailto:${profile.email}`}>{profile.email}</a>
           )}
-          <div class="actions">
-            {profile.linkedin && (
-              <a class="button ghost" href={profile.linkedin} rel="me noopener noreferrer">LinkedIn</a>
-            )}
-            {profile.github && (
-              <a class="button ghost" href={profile.github} rel="me noopener noreferrer">GitHub</a>
-            )}
-          </div>
+          <SocialLinks email={profile.email} linkedin={profile.linkedin} github={profile.github} />
         </div>
       </section>
     </div>
@@ -317,6 +283,7 @@ const nav = [
   <footer class="site-footer">
     <div class="wrap">
       <p>{profile.name} · {profile.location}</p>
+      <SocialLinks email={profile.email} linkedin={profile.linkedin} github={profile.github} />
       <p>Selected work is summarized from public GitHub repositories.</p>
     </div>
   </footer>

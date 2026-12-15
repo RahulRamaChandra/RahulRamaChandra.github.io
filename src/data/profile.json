@@ -10,7 +10,7 @@
   "projectsIntro": "Public repositories. Summaries follow each repository's README and source.",
   "contactNote": "Open to conversations about applying AI thoughtfully.",
   "seo": {
-    "title": "Rahul Rama Chandran · AI Delivery Lead & Data Protection Officer",
+    "title": "Rahul Rama Chandran \u00b7 AI Delivery Lead & Data Protection Officer",
     "description": "Data Protection Officer and AI Delivery Lead at Idiro Analytics in Dublin. People-first AI, responsible AI, data protection, and machine learning."
   },
   "about": [
@@ -45,23 +45,74 @@
     "Generative AI & LLMs"
   ],
   "skills": [
-    { "name": "Azure AI", "logo": "/icons/azure.svg" },
-    { "name": "Microsoft Fabric", "logo": "/icons/microsoft-fabric.svg" },
-    { "name": "Claude", "logo": "/icons/claude.svg" },
-    { "name": "Hugging Face", "logo": "/icons/huggingface.svg" },
-    { "name": "Python", "logo": "/icons/python.svg" },
-    { "name": "PyTorch", "logo": "/icons/pytorch.svg" },
-    { "name": "scikit-learn", "logo": "/icons/scikit-learn.svg" },
-    { "name": "Pandas", "logo": "/icons/pandas.svg" },
-    { "name": "NumPy", "logo": "/icons/numpy.svg" },
-    { "name": "Jupyter", "logo": "/icons/jupyter.svg" },
-    { "name": "Power BI", "logo": "/icons/powerbi.svg" },
-    { "name": "MySQL", "logo": "/icons/mysql.svg" },
-    { "name": "Flask", "logo": "/icons/flask.svg" },
-    { "name": "FastAPI", "logo": "/icons/fastapi.svg" },
-    { "name": "TypeScript", "logo": "/icons/typescript.svg" },
-    { "name": "Git", "logo": "/icons/git.svg" },
-    { "name": "GitHub", "logo": "/icons/github.svg" }
+    {
+      "name": "Azure AI",
+      "logo": "/icons/azure.svg"
+    },
+    {
+      "name": "Microsoft Fabric",
+      "logo": "/icons/microsoft-fabric.svg"
+    },
+    {
+      "name": "Claude",
+      "logo": "/icons/claude.svg"
+    },
+    {
+      "name": "Hugging Face",
+      "logo": "/icons/huggingface.svg"
+    },
+    {
+      "name": "Python",
+      "logo": "/icons/python.svg"
+    },
+    {
+      "name": "PyTorch",
+      "logo": "/icons/pytorch.svg"
+    },
+    {
+      "name": "scikit-learn",
+      "logo": "/icons/scikit-learn.svg"
+    },
+    {
+      "name": "Pandas",
+      "logo": "/icons/pandas.svg"
+    },
+    {
+      "name": "NumPy",
+      "logo": "/icons/numpy.svg"
+    },
+    {
+      "name": "Jupyter",
+      "logo": "/icons/jupyter.svg"
+    },
+    {
+      "name": "Power BI",
+      "logo": "/icons/powerbi.svg"
+    },
+    {
+      "name": "MySQL",
+      "logo": "/icons/mysql.svg"
+    },
+    {
+      "name": "Flask",
+      "logo": "/icons/flask.svg"
+    },
+    {
+      "name": "FastAPI",
+      "logo": "/icons/fastapi.svg"
+    },
+    {
+      "name": "TypeScript",
+      "logo": "/icons/typescript.svg"
+    },
+    {
+      "name": "Git",
+      "logo": "/icons/git.svg"
+    },
+    {
+      "name": "GitHub",
+      "logo": "/icons/github.svg"
+    }
   ],
   "experience": [
     {
@@ -93,7 +144,9 @@
           "location": "Dublin, Ireland",
           "highlights": []
         }
-      ]
+      ],
+      "logo": "/logos/orgs/idiro.png",
+      "logoAlt": "Idiro Analytics logo"
     },
     {
       "organization": "East Venice Sweet Water W.L.L.",
@@ -103,19 +156,11 @@
           "start": "2025-12",
           "end": "",
           "location": "Bahrain",
-          "highlights": [],
-          "links": [
-            {
-              "label": "Company site",
-              "url": "https://eastvenicesweetwater.com"
-            },
-            {
-              "label": "Repository",
-              "url": "https://github.com/RahulRamaChandra/east-venice-sweet-water"
-            }
-          ]
+          "highlights": []
         }
-      ]
+      ],
+      "logo": "/logos/orgs/east-venice.jpg",
+      "logoAlt": "East Venice Sweet Water logo"
     },
     {
       "organization": "Techvantage Analytics",
@@ -127,7 +172,9 @@
           "location": "Thiruvananthapuram, Kerala, India",
           "highlights": []
         }
-      ]
+      ],
+      "logo": "/logos/orgs/techvantage.svg",
+      "logoAlt": "Techvantage logo"
     },
     {
       "organization": "IMS Learning Resources Pvt. Ltd.",
@@ -142,7 +189,9 @@
             "Mathematics tutor for quantitative aptitude, data interpretation, and logical reasoning."
           ]
         }
-      ]
+      ],
+      "logo": "/logos/orgs/ims.svg",
+      "logoAlt": "IMS Learning Resources logo"
     },
     {
       "organization": "Cognizant",
@@ -154,7 +203,9 @@
           "location": "Chennai, Tamil Nadu, India",
           "highlights": []
         }
-      ]
+      ],
+      "logo": "/logos/orgs/cognizant.png",
+      "logoAlt": "Cognizant logo"
     },
     {
       "organization": "Growing Stars Inc",
@@ -169,7 +220,9 @@
             "Teaching covered algebra, trigonometry, geometry, calculus, and statistics."
           ]
         }
-      ]
+      ],
+      "logo": "/logos/orgs/growing-stars.svg",
+      "logoAlt": "Growing Stars logo"
     }
   ],
   "education": [
@@ -178,21 +231,27 @@
       "credential": "MSc, Business Analytics",
       "start": "2023-09",
       "end": "2024-09",
-      "details": ""
+      "details": "",
+      "logo": "/logos/orgs/dbs.png",
+      "logoAlt": "Dublin Business School logo"
     },
     {
       "school": "College of Engineering, Trivandrum",
       "credential": "MTech, Mechatronics, Robotics, and Automation Engineering",
       "start": "2018",
       "end": "2020",
-      "details": ""
+      "details": "",
+      "logo": "/logos/orgs/cet.png",
+      "logoAlt": "College of Engineering Trivandrum emblem"
     },
     {
       "school": "Amal Jyothi College of Engineering",
       "credential": "BTech, Mechanical Engineering",
       "start": "2014",
       "end": "2018",
-      "details": ""
+      "details": "",
+      "logo": "/logos/orgs/amal-jyothi.png",
+      "logoAlt": "Amal Jyothi College of Engineering emblem"
     }
   ],
   "certifications": [
@@ -268,7 +327,14 @@
       "featured": true,
       "url": "https://github.com/RahulRamaChandra/Text-Summarizer-Project",
       "summary": "End-to-end abstractive summarization project. It ingests the SAMSum dataset, fine-tunes google/pegasus-cnn_dailymail, and evaluates with ROUGE and sacreBLEU. The repository also includes a FastAPI service and a Dockerfile.",
-      "tags": ["Python", "PyTorch", "Hugging Face", "Pegasus", "FastAPI", "Docker"],
+      "tags": [
+        "Python",
+        "PyTorch",
+        "Hugging Face",
+        "Pegasus",
+        "FastAPI",
+        "Docker"
+      ],
       "links": []
     },
     {
@@ -276,7 +342,13 @@
       "featured": true,
       "url": "https://github.com/RahulRamaChandra/Interview-Question-Generator",
       "summary": "A FastAPI application that accepts a PDF and writes interview questions and answers to CSV. Document handling uses LangChain, PyPDF, OpenAI chat models (the splitter is configured for gpt-3.5-turbo), and a FAISS vector store.",
-      "tags": ["Python", "LangChain", "OpenAI", "FAISS", "FastAPI"],
+      "tags": [
+        "Python",
+        "LangChain",
+        "OpenAI",
+        "FAISS",
+        "FastAPI"
+      ],
       "links": []
     },
     {
@@ -284,7 +356,13 @@
       "featured": true,
       "url": "https://github.com/RahulRamaChandra/aps-fault-detection",
       "summary": "Sensor fault detection for the APS failure training set, organised as a training and batch-prediction pipeline: ingestion, validation, transformation, training, evaluation, and a model pusher. Dependencies include pandas, NumPy, scikit-learn, XGBoost, FastAPI, MongoDB, and Apache Airflow.",
-      "tags": ["Python", "scikit-learn", "XGBoost", "Pandas", "FastAPI"],
+      "tags": [
+        "Python",
+        "scikit-learn",
+        "XGBoost",
+        "Pandas",
+        "FastAPI"
+      ],
       "links": []
     },
     {
@@ -292,28 +370,22 @@
       "featured": true,
       "url": "https://github.com/RahulRamaChandra/Power_BI_Projects",
       "summary": "Analytics reports in Power BI, including a product report and a student spend analysis saved as .pbix files, plus an insurance-claims dataset and notebook.",
-      "tags": ["Power BI", "Analytics"],
+      "tags": [
+        "Power BI",
+        "Analytics"
+      ],
       "links": []
-    },
-    {
-      "title": "East Venice Sweet Water",
-      "featured": true,
-      "url": "https://github.com/RahulRamaChandra/east-venice-sweet-water",
-      "summary": "Website for East Venice Sweet Water. The repository describes a sweet-water supply with tanker delivery for pools, hotels, and construction sites, built with React, TypeScript, Vite, and Tailwind, with Supabase among the dependencies.",
-      "tags": ["TypeScript", "React", "Vite", "Tailwind", "Supabase"],
-      "links": [
-        {
-          "label": "Site",
-          "url": "https://eastvenicesweetwater.com"
-        }
-      ]
     },
     {
       "title": "ML Notebooks",
       "featured": true,
       "url": "https://github.com/RahulRamaChandra/ML-Notebooks",
       "summary": "Jupyter notebooks for California housing price prediction, MNIST classification, the Titanic dataset, and a spam classifier, plus a folder of APS sensor-fault notebooks.",
-      "tags": ["Python", "Jupyter", "Machine learning"],
+      "tags": [
+        "Python",
+        "Jupyter",
+        "Machine learning"
+      ],
       "links": []
     },
     {
@@ -321,7 +393,10 @@
       "featured": false,
       "url": "https://github.com/RahulRamaChandra/WeBot",
       "summary": "Python web-crawler toolkit built with crawl4ai: breadth-first deep crawls, link filtering, and page extraction to markdown and JSON.",
-      "tags": ["Python", "crawl4ai"],
+      "tags": [
+        "Python",
+        "crawl4ai"
+      ],
       "links": []
     },
     {
@@ -329,7 +404,10 @@
       "featured": false,
       "url": "https://github.com/RahulRamaChandra/Agents",
       "summary": "Repository for the Hugging Face Agents course. The public tree is a short README naming the course.",
-      "tags": ["Hugging Face", "Agents"],
+      "tags": [
+        "Hugging Face",
+        "Agents"
+      ],
       "links": []
     },
     {
@@ -337,7 +415,9 @@
       "featured": false,
       "url": "https://github.com/RahulRamaChandra/Decision-Analytics-Chatbot",
       "summary": "Described in the repository as a chatbot for the firm Decision Analytics. Implementation files are not in the public tree.",
-      "tags": ["Chatbot"],
+      "tags": [
+        "Chatbot"
+      ],
       "links": []
     },
     {
@@ -345,7 +425,11 @@
       "featured": false,
       "url": "https://github.com/RahulRamaChandra/Exploratory-Data-Analysis",
       "summary": "Notebooks on visualization and feature engineering, including bike-sharing trips and Cristiano Ronaldo match data.",
-      "tags": ["Python", "Jupyter", "EDA"],
+      "tags": [
+        "Python",
+        "Jupyter",
+        "EDA"
+      ],
       "links": []
     },
     {
@@ -353,7 +437,9 @@
       "featured": false,
       "url": "https://github.com/RahulRamaChandra/Python-Projects",
       "summary": "Small applied Python programs, including a QR-code generator, password generator, BMI calculator, and GUI tools for a text editor, student records, and weight conversion.",
-      "tags": ["Python"],
+      "tags": [
+        "Python"
+      ],
       "links": []
     },
     {
@@ -361,7 +447,9 @@
       "featured": false,
       "url": "https://github.com/RahulRamaChandra/Advanced_Python_Projects",
       "summary": "GUI scripts for a digital clock, desktop notifications, and a music player, plus the Monty Hall problem, spelling correction, turtle graphics, and extracting text from video.",
-      "tags": ["Python"],
+      "tags": [
+        "Python"
+      ],
       "links": []
     },
     {
@@ -369,7 +457,11 @@
       "featured": false,
       "url": "https://github.com/RahulRamaChandra/Flask",
       "summary": "Flask samples, including a MySQL-backed app, and a separate flask_demo with templates and static files.",
-      "tags": ["Python", "Flask", "MySQL"],
+      "tags": [
+        "Python",
+        "Flask",
+        "MySQL"
+      ],
       "links": [
         {
           "label": "flask_demo",
@@ -382,7 +474,11 @@
       "featured": false,
       "url": "https://github.com/RahulRamaChandra/Pandas",
       "summary": "Notebook practice, including a Titanic solution folder.",
-      "tags": ["Python", "Pandas", "Jupyter"],
+      "tags": [
+        "Python",
+        "Pandas",
+        "Jupyter"
+      ],
       "links": []
     },
     {
@@ -390,7 +486,10 @@
       "featured": false,
       "url": "https://github.com/RahulRamaChandra/MySQL",
       "summary": "SQL scripts for queries, joins, and stored procedures.",
-      "tags": ["MySQL", "SQL"],
+      "tags": [
+        "MySQL",
+        "SQL"
+      ],
       "links": []
     },
     {
@@ -398,7 +497,9 @@
       "featured": false,
       "url": "https://github.com/RahulRamaChandra/Statistics",
       "summary": "Two folders of statistics notes.",
-      "tags": ["Statistics"],
+      "tags": [
+        "Statistics"
+      ],
       "links": []
     }
   ]

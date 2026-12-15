@@ -55,22 +55,13 @@ const nav = [
     <nav class="nav" aria-label="Page">
       {nav.map(([label, href]) => <a href={href}>{label}</a>)}
     </nav>
-    <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Toggle color theme">
-      <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
-        <path d="M21 14.5A8.5 8.5 0 1 1 9.5 3 7 7 0 0 0 21 14.5z"></path>
-      </svg>
-      <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
-        <circle cx="12" cy="12" r="4"></circle>
-        <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
-      </svg>
-    </button>
   </header>
 
   <main id="content">
     <div class="wrap" id="top">
       <section class="hero" aria-labelledby="hero-title">
         <div>
-          <p class="kicker">{profile.location}</p>
+          <p class="eyebrow">{profile.location}</p>
           <h1 id="hero-title">{profile.name}</h1>
           <p class="role">{profile.role}</p>
           <p class="lede">{profile.tagline}</p>
@@ -107,7 +98,6 @@ const nav = [
 
       {profile.about.length > 0 && (
         <section class="section" id="about" aria-labelledby="about-title">
-          <p class="kicker">01</p>
           <h2 id="about-title">About</h2>
           <div class="about-grid">
             <div class="prose">
@@ -129,7 +119,6 @@ const nav = [
 
       {(focus.length > 0 || skills.length > 0) && (
         <section class="section" id="skills" aria-labelledby="skills-title">
-          <p class="kicker">02</p>
           <h2 id="skills-title">Skills</h2>
           {focus.length > 0 && (
             <ul class="focus">
@@ -155,7 +144,6 @@ const nav = [
 
       {projects.length > 0 && (
         <section class="section" id="work" aria-labelledby="work-title">
-          <p class="kicker">03</p>
           <h2 id="work-title">Selected work</h2>
           {profile.projectsIntro && <p class="lede">{profile.projectsIntro}</p>}
           {featuredProjects.length > 0 && (
@@ -201,11 +189,17 @@ const nav = [
 
       {experience.length > 0 && (
         <section class="section" id="experience" aria-labelledby="experience-title">
-          <p class="kicker">04</p>
           <h2 id="experience-title">Experience</h2>
           {experience.map((org) => (
             <article class="org">
-              <h3>{org.organization}</h3>
+              <div class="org-head">
+                {org.logo ? (
+                  <img class="org-logo" src={org.logo} alt={org.logoAlt || ""} />
+                ) : (
+                  <span class="monogram" aria-hidden="true">{org.organization.slice(0, 1)}</span>
+                )}
+                <h3>{org.organization}</h3>
+              </div>
               {org.roles.map((role) => (
                 <div class="role-block">
                   <h4>{role.title}</h4>
@@ -218,13 +212,6 @@ const nav = [
                       {role.highlights.map((item) => <li>{item}</li>)}
                     </ul>
                   )}
-                  {role.links && role.links.length > 0 && (
-                    <div class="inline-links">
-                      {role.links.map((link) => (
-                        <a href={link.url} rel="noopener noreferrer">{link.label}</a>
-                      ))}
-                    </div>
-                  )}
                 </div>
               ))}
             </article>
@@ -234,15 +221,23 @@ const nav = [
 
       {education.length > 0 && (
         <section class="section" id="education" aria-labelledby="education-title">
-          <p class="kicker">05</p>
           <h2 id="education-title">Education</h2>
           <ul class="edu-list">
             {education.map((item) => (
               <li>
-                <h3>{item.school}</h3>
-                <p class="credential">{item.credential}</p>
-                <p class="meta">{formatRange(item.start, item.end)}</p>
-                {item.details && <p>{item.details}</p>}
+                <div class="org-head">
+                  {item.logo ? (
+                    <img class="org-logo" src={item.logo} alt={item.logoAlt || ""} />
+                  ) : (
+                    <span class="monogram" aria-hidden="true">{item.school.slice(0, 1)}</span>
+                  )}
+                  <div>
+                    <h3>{item.school}</h3>
+                    <p class="credential">{item.credential}</p>
+                    <p class="meta">{formatRange(item.start, item.end)}</p>
+                    {item.details && <p>{item.details}</p>}
+                  </div>
+                </div>
               </li>
             ))}
           </ul>
@@ -251,7 +246,6 @@ const nav = [
 
       {certifications.length > 0 && (
         <section class="section" id="certifications" aria-labelledby="certifications-title">
-          <p class="kicker">06</p>
           <h2 id="certifications-title">Certifications</h2>
           {featuredCerts.length > 0 && (
             <div class="featured-certs">
@@ -301,7 +295,6 @@ const nav = [
       )}
 
       <section class="section" id="contact" aria-labelledby="contact-title">
-        <p class="kicker">07</p>
         <h2 id="contact-title">Contact</h2>
         <div class="contact-panel">
           {profile.contactNote && <p class="lede">{profile.contactNote}</p>}

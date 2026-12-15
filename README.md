@@ -6,6 +6,10 @@ Profile, experience, education, certifications, skills, and project cards all li
 
 [`src/data/profile.json`](src/data/profile.json)
 
+## Colour
+
+The palette is the block of variables at the top of [`src/styles/global.css`](src/styles/global.css): `--surface`, `--primary`, `--text`, `--muted`, `--border`, `--accent`, and `--accent-text`. Change those values to restyle the site. The current accent `#4CAF50` is the green from the candlestick reference. `--accent-text` is a darker shade of that green so links stay readable on white.
+
 ## Edit the site
 
 Change `src/data/profile.json`, then rebuild. You do not need to touch the page templates for ordinary updates.

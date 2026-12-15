@@ -1,7 +1,5 @@
 ---
 import profile from "../data/profile.json";
-import "@fontsource/fraunces/latin-500.css";
-import "@fontsource/fraunces/latin-600.css";
 import "../styles/global.css";
 
 interface Props {
@@ -66,8 +64,7 @@ if (profile.email) person.email = `mailto:${profile.email}`;
     <meta name="author" content={profile.name} />
     <link rel="canonical" href={canonical} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <meta name="theme-color" content="#f4f0e6" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#121410" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#ffffff" />
     <meta property="og:type" content="profile" />
     <meta property="og:site_name" content={profile.name} />
     <meta property="og:title" content={title} />
@@ -81,45 +78,10 @@ if (profile.email) person.email = `mailto:${profile.email}`;
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={image} />
-    <script is:inline>
-      (function () {
-        try {
-          var stored = localStorage.getItem("theme");
-          var theme =
-            stored === "light" || stored === "dark"
-              ? stored
-              : window.matchMedia("(prefers-color-scheme: dark)").matches
-                ? "dark"
-                : "light";
-          document.documentElement.setAttribute("data-theme", theme);
-          document.documentElement.style.colorScheme = theme;
-        } catch (e) {}
-      })();
-    </script>
     <script type="application/ld+json" set:html={JSON.stringify(person)} />
   </head>
   <body>
     <a class="skip" href="#content">Skip to content</a>
     <slot />
-    <script is:inline>
-      (function () {
-        var button = document.querySelector("[data-theme-toggle]");
-        if (!button) return;
-        button.setAttribute(
-          "aria-pressed",
-          document.documentElement.getAttribute("data-theme") === "dark" ? "true" : "false"
-        );
-        button.addEventListener("click", function () {
-          var current = document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
-          var next = current === "dark" ? "light" : "dark";
-          document.documentElement.setAttribute("data-theme", next);
-          document.documentElement.style.colorScheme = next;
-          try {
-            localStorage.setItem("theme", next);
-          } catch (e) {}
-          button.setAttribute("aria-pressed", next === "dark" ? "true" : "false");
-        });
-      })();
-    </script>
   </body>
 </html>
